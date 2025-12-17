@@ -1,0 +1,35 @@
+nohup: ignoring input
+
+> nextn@0.1.0 start
+> next start
+
+   ▲ Next.js 15.3.3
+   - Local:        http://localhost:3000
+   - Network:      http://62.181.53.185:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.2s
+ ⨯ Failed to write image to cache 1pwNMrxLQSk-y1bZ7akF57_eZPBGHqzyrh0J_wmUILI [Error: EACCES: permission denied, open '/var/www/tecture/tecture_frontend/.next/cache/images/1pwNMrxLQSk-y1bZ7akF57_eZPBGHqzyrh0J_wmUILI/1209600.1764924131911.BUEWwQOuAnvAQAWK6vXBzBCJfPTy5RYhRqgNLkgNuJs.Vy8iMjI4Ny11QUJ5dElueUcvcS9HYmhxaEgwOFFBMk1sS0Ui.webp'] {
+  errno: -13,
+  code: 'EACCES',
+  syscall: 'open',
+  path: '/var/www/tecture/tecture_frontend/.next/cache/images/1pwNMrxLQSk-y1bZ7akF57_eZPBGHqzyrh0J_wmUILI/1209600.1764924131911.BUEWwQOuAnvAQAWK6vXBzBCJfPTy5RYhRqgNLkgNuJs.Vy8iMjI4Ny11QUJ5dElueUcvcS9HYmhxaEgwOFFBMk1sS0Ui.webp'
+}
+ ⨯ Failed to write image to cache EoYIP-wPwRCMcTtwpTjmvdrU0t2Yt6ZGc5sKTAbKJTY [Error: EACCES: permission denied, open '/var/www/tecture/tecture_frontend/.next/cache/images/EoYIP-wPwRCMcTtwpTjmvdrU0t2Yt6ZGc5sKTAbKJTY/1209600.1764924139347.91L_KMESXdPyiuyK0H2HwuS6qtBC9ie4_Rt0ZdwEGXg.Vy8iNDFjLWZzbFR3dGtSemFpQ3VJRW9rSVN3RkcyTkNjZyI.webp'] {
+  errno: -13,
+  code: 'EACCES',
+  syscall: 'open',
+  path: '/var/www/tecture/tecture_frontend/.next/cache/images/EoYIP-wPwRCMcTtwpTjmvdrU0t2Yt6ZGc5sKTAbKJTY/1209600.1764924139347.91L_KMESXdPyiuyK0H2HwuS6qtBC9ie4_Rt0ZdwEGXg.Vy8iNDFjLWZzbFR3dGtSemFpQ3VJRW9rSVN3RkcyTkNjZyI.webp'
+}
+ ⨯ Failed to write image to cache ZOW_2rILJPoFwjmh0hvHjKZqscZv6XafxlHYFFkNgkk [Error: EACCES: permission denied, open '/var/www/tecture/tecture_frontend/.next/cache/images/ZOW_2rILJPoFwjmh0hvHjKZqscZv6XafxlHYFFkNgkk/1209600.1764924141072.8H869NcH1QcDtSIYb-TiSubVMx7yqUXe8jcKH_RPD6U.Vy8iMWQyZC1MUWVkeVU2NmloU3ZTZ3JSRmNSNHc4Q0tGaU0i.webp'] {
+  errno: -13,
+  code: 'EACCES',
+  syscall: 'open',
+  path: '/var/www/tecture/tecture_frontend/.next/cache/images/ZOW_2rILJPoFwjmh0hvHjKZqscZv6XafxlHYFFkNgkk/1209600.1764924141072.8H869NcH1QcDtSIYb-TiSubVMx7yqUXe8jcKH_RPD6U.Vy8iMWQyZC1MUWVkeVU2NmloU3ZTZ3JSRmNSNHc4Q0tGaU0i.webp'
+}
+ ⨯ Failed to write image to cache 9Oiu71C226LC3kg4-jG3y6MuOK4zgesLSWXCMLiTJpA [Error: EACCES: permission denied, open '/var/www/tecture/tecture_frontend/.next/cache/images/9Oiu71C226LC3kg4-jG3y6MuOK4zgesLSWXCMLiTJpA/1209600.1764924141078.bItTirVTWonWwONiYL1Bs1Vw9CNjn5PS5U0Sf4UVAyk.Vy8iMWMyNi1GNlZnWmo1OUc2VER3TjZibXlscTYxdEY5ak0i.webp'] {
+  errno: -13,
+  code: 'EACCES',
+  syscall: 'open',
+  path: '/var/www/tecture/tecture_frontend/.next/cache/images/9Oiu71C226LC3kg4-jG3y6MuOK4zgesLSWXCMLiTJpA/1209600.1764924141078.bItTirVTWonWwONiYL1Bs1Vw9CNjn5PS5U0Sf4UVAyk.Vy8iMWMyNi1GNlZnWmo1OUc2VER3TjZibXlscTYxdEY5ak0i.webp'
+}
