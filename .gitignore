@@ -43,3 +43,10 @@ next-env.d.ts
 # firebase
 firebase-debug.log
 firestore-debug.log
+
+# security - markers of compromise
+.pwned
+
+# logs (may contain sensitive information)
+*.log
+output*.log
